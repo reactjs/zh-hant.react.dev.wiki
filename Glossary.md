@@ -1,75 +1,94 @@
-## A
+# React 繁體中文文件翻譯
+
+## 文件翻譯規範
+
+> 本文件翻譯遵循[中文排版指南](https://github.com/sparanoid/chinese-copywriting-guidelines)，翻譯前請先閱讀 [Universal Style Guide](https://github.com/reactjs/reactjs.org-translation/blob/master/style-guide.md) 並遵循以下規範進行翻譯：
+
+* 中英文之間需要增加空格
+* 中文與數字之間需要增加空格
+* 數字與單位之間需要增加空格
+* 全形標點與其他字符之間不加空格
+* 使用全形中文標點符號
+* 數字使用半形字符
+* 遇到完整的英文整句、特殊名詞，其內容使用半形標點符號
+* 檢查譯文與原文的總行數是否相符。
+* 原文中的雙引號（`" "`）請替換成中文的引號（`「」`）。
+* 請勿自行增加譯註或是其他不存在於原文的內容。
+
+## 專有名詞翻譯對照（按字母排序）
+
+### A
 - **array**
 - **attribute**
 
-## B
+### B
 
-## C
+### C
 - **component**
 - **children**
 - **constructor**
 - **class**
 
-## D
+### D
 - **devTools**: 開發者工具
 
-## E
+### E
 - **element**
 - **event handler**
 
-## F
+### F
 - **function**
 
-## G
+### G
 
-## H
+### H
 
-## I
+### I
 - **immutable**
 
-## J
+### J
 
-## K
+### K
 
-## L
+### L
 - **library**: 函式庫
 
-## M
+### M
 
-## N
+### N
 - **node**
 - **number**
 - **null**
 
-## O
+### O
 - **object**
 
-## P
+### P
 - **prop**
 - **parent**
 - **pure**
 
-## Q
+### Q
 
-## R
+### R
 - **rendering**
 - **root**
 
-## S
+### S
 - **state**
 - **string**
 
-## T
+### T
 - **tree**
 
-## U
+### U
 
-## V
+### V
 
-## W
+### W
 
-## X
+### X
 
-## Y
+### Y
 
-## Z
+### Z
