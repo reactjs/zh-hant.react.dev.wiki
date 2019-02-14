@@ -1,0 +1,17 @@
+- **Library**: 函式庫
+- **Rendering**
+- **Elements**
+- **Component**: anything with the word component in it: component, parent component, child component, pure component, higher-order component, controlled component
+- **root**
+- **node**
+- **attribute**
+- **tree**
+- **event handler**
+- **state and prop**
+- **any primitive types**: such as array, object, number, null, string, etc.
+- **parent/children**
+- **devTools**
+- **constructor**
+- **class, function**
+- **anything in ES6**: like arrow function, template literal
+- **immutability (debatable)**
