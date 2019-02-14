@@ -5,7 +5,7 @@
 ## B
 
 ## C
-- **component**: anything with the word component in it: component, parent component, child component, pure component, higher-order component, controlled component
+- **component**
 - **children**
 - **constructor**
 - **class**
@@ -14,7 +14,7 @@
 - **devTools**: 開發者工具
 
 ## E
-- **Elements**
+- **element**
 - **event handler**
 
 ## F
@@ -47,6 +47,7 @@
 ## P
 - **prop**
 - **parent**
+- **pure**
 
 ## Q
 
