@@ -46,9 +46,10 @@
 ### G
 
 ### H
+- **higher-order component**
 
 ### I
-- **immutable**
+- **immutable/immutability**
 
 ### J
 
@@ -71,22 +72,26 @@
 - **prop**
 - **parent**
 - **pure**
+- **pure component**
 
 ### Q
 
 ### R
-- **rendering**
+- **render/rendering**
 - **root**
+- **reusable/reusability**
+- **read-only**：唯獨性
 
 ### S
-- **state**
-- **string**
+- **state**：狀態
+- **string**：字串
+- **scope**: 作用域
 
 ### T
-- **tree**
+- **tree**: 樹
 
 ### U
-- **UI**
+- **UI**：使用者介面
 
 ### V
 - **view**
