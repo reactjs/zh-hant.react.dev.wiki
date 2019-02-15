@@ -32,7 +32,7 @@
 - **class**
 
 ### D
-- **devTools**: 開發者工具
+- **dev tools**: 開發者工具
 
 ### E
 - **element**
