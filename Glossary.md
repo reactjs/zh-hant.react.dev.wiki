@@ -83,14 +83,14 @@
 - **read-only**
 
 ### S
-- **state**：狀態
-- **string**：字串
+- **state**
+- **string**
 
 ### T
 - **tree**
 
 ### U
-- **UI*
+- **UI**
 
 ### V
 - **view**
