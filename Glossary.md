@@ -80,18 +80,17 @@
 - **render/rendering**
 - **root**
 - **reusable/reusability**
-- **read-only**：唯獨性
+- **read-only**
 
 ### S
 - **state**：狀態
 - **string**：字串
-- **scope**: 作用域
 
 ### T
-- **tree**: 樹
+- **tree**
 
 ### U
-- **UI**：使用者介面
+- **UI*
 
 ### V
 - **view**
