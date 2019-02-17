@@ -49,7 +49,7 @@
 - **higher-order component**
 
 ### I
-- **immutable/immutability**
+-
 
 ### J
 
