@@ -20,7 +20,7 @@
 
 > 詞彙的翻譯對照請參考 [Glossary](https://github.com/reactjs/zh-hant.reactjs.org/issues/8) 的討論，若有任何問題歡迎在該 issue 提出討論。
 
-> 以下詞彙請使用英文原文。
+以下詞彙請於翻譯中使用英文原文。
 
 ### A
 - **array**
