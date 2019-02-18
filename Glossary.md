@@ -53,7 +53,6 @@
 - **higher-order component**
 
 ### I
--
 
 ### J
 
@@ -86,6 +85,7 @@
 - **root**
 - **reusable/reusability**
 - **read-only**
+- **re-render**: 重新 render
 
 ### S
 - **state**
