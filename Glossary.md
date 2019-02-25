@@ -71,12 +71,14 @@
 
 ### O
 - **object**
+- **optimize**: 最佳化
 
 ### P
 - **prop**
 - **parent**
 - **pure**
 - **pure component**
+- **performance**: 效能
 
 ### Q
 
