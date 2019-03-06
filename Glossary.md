@@ -51,6 +51,7 @@
 
 ### H
 - **higher-order component**
+- **helper**
 
 ### I
 
