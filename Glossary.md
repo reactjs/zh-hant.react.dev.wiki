@@ -92,6 +92,7 @@
 - **reusable/reusability**
 - **read-only**
 - **re-render**: 重新 render
+- **return**: 回傳
 
 ### S
 - **state**
