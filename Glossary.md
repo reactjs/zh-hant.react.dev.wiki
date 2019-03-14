@@ -37,6 +37,7 @@
 - **children**
 - **constructor**
 - **class**
+- **call**: 呼叫
 
 ### D
 - **dev tools**: 開發者工具
