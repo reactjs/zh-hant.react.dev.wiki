@@ -57,6 +57,7 @@
 
 ### I
 - **instance**：實例
+- **immutable**
 
 ### J
 
