@@ -16,7 +16,8 @@
 * 請勿自行增加譯註或是其他不存在於原文的內容
 * 部分詞彙可能是複數，請一律使用「小單數名詞」，若在開頭請使用大寫。例如：`Components` 請修改為 `Component`
 * 部分詞彙可能是動詞，請一律去掉動詞的時態，例如：`re-rendered` 請修改為 `re-render`
-* 原始類型如 boolean、null、undefined 等詞彙請一律使用英文
+* 原始類型如 `boolean`、`null`、`undefined` 等詞彙請一律使用英文
+* 原文中的外部連結若是參考至 [MDN](https://developer.mozilla.org/en-US/) 或是 [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)，可以將連結換成繁體中文的連結，請參考 [Universal Style Guide 的 External Links](https://github.com/reactjs/reactjs.org-translation/blob/master/style-guide.md#external-links)
 
 ## 詞彙翻譯對照（按字母排序）
 
