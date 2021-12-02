@@ -79,6 +79,7 @@
 ### O
 - **object**
 - **optimize**: 最佳化
+- **opinionated**
 
 ### P
 - **prop**
