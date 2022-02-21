@@ -82,7 +82,7 @@
 - **opinionated**
 
 ### P
-- **prop**
+- **prop**/**props**
 - **parent**
 - **pure**
 - **pure component**
