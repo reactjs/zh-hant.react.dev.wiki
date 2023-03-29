@@ -48,7 +48,7 @@
 - **event handler**
 
 ### F
-- **function**
+- **function**: 函式
 - **fallback**
 
 ### G
