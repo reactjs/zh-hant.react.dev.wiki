@@ -42,10 +42,12 @@
 
 ### D
 - **dev tools**: 開發者工具
+- **default export**
 
 ### E
 - **element**
 - **event handler**
+- **export**
 
 ### F
 - **function**: 函式
@@ -75,6 +77,7 @@
 - **node**
 - **number**
 - **null**
+- **named export**
 
 ### O
 - **object**
