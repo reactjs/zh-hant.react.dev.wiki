@@ -104,6 +104,7 @@
 ### S
 - **state**
 - **string**
+- **side effect**
 
 ### T
 - **tree**
